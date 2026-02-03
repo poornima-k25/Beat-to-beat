@@ -1,0 +1,457 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+body {
+  background: linear-gradient(135deg, midnightblue, midnightblue);
+  color: white;
+}
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px 16px 90px; 
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 26px;
+  white-space: nowrap;
+}
+
+.header input {
+  flex: 1;
+  max-width: 320px;
+  padding: 10px 14px;
+  border-radius: 22px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+.categories {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.categories button {
+  padding: 8px 18px;
+  border-radius: 22px;
+  border: none;
+  background: white;
+  color: rgb(44, 174, 183);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: 0.3s;
+}
+
+.categories .active,
+.categories button:hover {
+  background: mediumorchid;
+}
+.section-title {
+  font-size: 18px;
+  margin-bottom: 14px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  border-radius: 18px;
+  padding: 16px 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+}
+
+.card img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.card p {
+  font-size: 13px;
+  opacity: 0.9;
+}
+.card button {
+  margin-top: 8px;
+  padding: 7px 16px;
+  border-radius: 20px;
+  border: none;
+  font-size: 13px;
+  background: violet;
+  color: white;
+  cursor: pointer;
+}
+
+.uninstall {
+  background: red !important;
+}
+
+.progress {
+  margin-top: 8px;
+  font-size: 13px;
+  background: green;
+  padding: 6px;
+  border-radius: 12px;
+}
+.back-btn {
+  background: none;
+  border: none;
+  color: violet;
+  font-size: 15px;
+  cursor: pointer;
+  margin-bottom: 14px;
+}
+
+.details {
+  max-width: 420px;
+  margin: auto;
+  text-align: center;
+}
+
+.details img {
+  width: 90px;
+  margin-bottom: 12px;
+}
+
+.details h2 {
+  margin-bottom: 6px;
+}
+
+.details p {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.details ul {
+  margin-top: 10px;
+  padding-left: 18px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.wishlist-btn {
+  margin-top: 10px;
+  background: deeppink;
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: midnightblue;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 10px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.bottom-nav button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.bottom-nav .active {
+  color: violet;
+}
+
+.count {
+  font-size: 13px;
+  opacity: 0.9;
+}
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: green;
+  color: black;
+  padding: 3px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.card {
+  position: relative;
+}
+
+.stars {
+  color: gold;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.chip {
+  display: inline-block;
+  background: blueviolet;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  margin-top: 5px;
+}
+.screenshots {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  margin: 15px 0 25px;
+}
+
+.screenshots img {
+  height: 160px;
+  border-radius: 14px;
+}
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+}
+
+.feature-card {
+  background: black;
+  padding: 12px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 14px;
+}
+.carousel {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.carousel img {
+  height: 180px;
+  border-radius: 16px;
+  flex-shrink: 0;
+}
+.app-stats {
+  display: flex;
+  gap: 14px;
+  margin: 10px 0 20px;
+  align-items: center;
+}
+
+.chip {
+  background: darkorchid;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+.page {
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.description {
+  color: lightgray;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+.recommend {
+  display: flex;
+  gap: 14px;
+}
+
+.small-card {
+  width: 100px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.small-card img {
+  width: 60px;
+  border-radius: 12px;
+}
+.skeleton {
+  background: linear-gradient(90deg, darkgrey,grey,darkgrey);
+  height: 120px;
+  border-radius: 12px;
+  animation: shimmer 1.2s infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200px; }
+  100% { background-position: 200px; }
+}
+.btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 12px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.btn.install {
+  background: linear-gradient(135deg, mediumpurple, deeppink);
+  color: white;
+  box-shadow: 0 0 15px rgba(236, 72, 153, 0.5);
+}
+
+.btn.install:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 25px rgba(236, 72, 153, 0.8);
+}
+.btn.uninstall {
+  background: linear-gradient(135deg, forestgreen, mediumseagreen);
+  color: white;
+  box-shadow: 0 0 12px rgba(34, 197, 94, 0.6);
+}
+
+.btn.uninstall:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 20px rgba(34, 197, 94, 0.9);
+}
+.progress {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: bold;
+  background: black;
+  color: mediumseagreen;
+  border: 1px solid mediumseagreen;
+}
+.songs {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.song-card {
+  background: black;
+  padding: 14px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.song-card:hover {
+  background: mediumorchid;
+}
+
+.like {
+  font-size: 18px;
+}
+
+.player {
+  position: fixed;
+  bottom: 60px;
+  left: 0;
+  width: 100%;
+  background: black;
+  padding: 12px;
+  text-align: center;
+  font-size: 16px;
+  border-top: 1px solid gray;
+}
+.card img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.details img {
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+}
+.card img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+.details img {
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+}
+.screenshots img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 16px;
+  margin-top: 10px;
+}
+ 
+
+.app-card img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;   
+  margin-bottom: 10px;
+}
+.app-logo {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+}
+.app-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.logo-box {
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-box img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+
